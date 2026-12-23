@@ -41,7 +41,6 @@ Para ver o resultado do build, use `npx serve out`. O `npm start` não funciona 
 .github/workflows/deploy.yml   Deploy no GitHub Pages
 assets/images/                 Imagens originais
 public/images/                 Imagens otimizadas (geradas, não editar)
-screenshots/                   Capturas de tela de referência
 scripts/optimize-images.mjs    Geração das imagens
 src/app/                       Layout, página, estilos e SEO
 src/components/                Componentes e seções da página
